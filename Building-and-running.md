@@ -25,5 +25,5 @@ The built img will be located in ```path/to/repo/root/kernel/GT-MOS.img```
 ## Running
 * With QEMU
 If not in kernel folder allready```cd kernel```then
-* Windows CMD:```run2.bat``` I think you can just type it in
+* Windows CMD:```run.bat``` I think you can just type it in
 * Mac / Linux:```make run```
